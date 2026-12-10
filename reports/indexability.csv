@@ -1,0 +1,17 @@
+url,rel,score,verdict,failing
+/,index.html,66,NOT-INDEXABLE,canonical;sitemap;indegree;word_count;title
+/berita/,berita/index.html,64,NOT-INDEXABLE,canonical;sitemap;word_count;title;meta_description;structured_data;soft_404
+/comments/feed/,comments/feed/index.html,48,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data;soft_404
+/feed/,feed/index.html,48,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;title;meta_description;structured_data;soft_404
+/karpet,karpet.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/kayu-parket,kayu-parket.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/kontak-kami,kontak-kami.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/kontak-kami/,kontak-kami/index.html,64,NOT-INDEXABLE,canonical;sitemap;word_count;title;meta_description;structured_data;soft_404
+/lapangan,lapangan.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/pattern-concrete/,pattern-concrete/index.html,64,NOT-INDEXABLE,canonical;sitemap;word_count;title;meta_description;structured_data;soft_404
+/proyek/building,proyek/building.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/proyek/public-space,proyek/public-space.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/proyek/residential,proyek/residential.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/tentang-kami/,tentang-kami/index.html,64,NOT-INDEXABLE,canonical;sitemap;word_count;title;meta_description;structured_data;soft_404
+/teraso,teraso.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
+/vinyl,vinyl.html,36,NOT-INDEXABLE,canonical;sitemap;indegree;click_depth;word_count;near_duplicate;title;meta_description;structured_data;soft_404
